@@ -18,5 +18,15 @@ Kendi eğittiğim kedi tespit modelini, kullanıcı girişi olan tam bir web uyg
    - Veritabanı adresi ve gizli anahtar kodun içine yazılmadı, `.env` dosyasından okunuyor. Frontend'in backend'e erişebilmesi için CORS ayarı yaptım.
 4. **Frontend (React):** Kayıt, giriş, fotoğraf yükleyip sonucu görme ve geçmiş tespitler sayfalarını yaptım. Token ile korunan istekler atıyor; arayüzü Tailwind ile tasarladım.
 
+## Ekran görüntüleri
+
+**Fotoğraf yükleme ve tespit sonucu**
+
+![Fotoğraf yükleme ekranı](ekran-goruntuleri/fotograf-yukleme.png)
+
+**Geçmiş işlemler**
+
+![Geçmiş işlemler ekranı](ekran-goruntuleri/gecmis-islemler.png)
+
 ## Sonuç
-Bir yapay zekâ modelini sadece komut satırında çalışan bir scriptten çıkarıp kimlik doğrulaması, veritabanı ve ayrı bir frontend'i olan uçtan uca bir uygulamaya dönüştürmeyi öğrendim. Backend–frontend iletişimi (REST, CORS), şifrelerin güvenli saklanması ve token tabanlı oturum yönetimi bu projede edindiğim en önemli kazanımlar oldu.
+Bir yapay zeka modelini sadece komut satırında çalışan bir scriptten çıkarıp kimlik doğrulaması, veritabanı ve ayrı bir frontend'i olan uçtan uca bir uygulamaya dönüştürmeyi öğrendim. Backend-frontend iletişimi (REST, CORS), şifrelerin güvenli saklanması ve token tabanlı oturum yönetimi bu projede edindiğim en önemli kazanımlar oldu.
